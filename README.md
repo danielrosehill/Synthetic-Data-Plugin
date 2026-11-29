@@ -63,6 +63,11 @@ claude plugins install synthetic-data@<marketplace>
   `speech-recording-scripts`, `check-diversity`; Python tooling moved to `uv`; Claude-CLI-only code made route-agnostic.
 - Earlier: first release (v0.1.0) with tabular, PII, text-record and evaluation skills.
 
+## Complementary plugins
+
+- [`custom-model-planning`](https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin): Plan small custom models and fine-tunes, then save training recipes privately and run them on Modal, RunPod or local…
+- [`data-annotation`](https://github.com/danielrosehill/Data-Annotation-Plugin): General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private…
+
 ## License
 
 MIT

@@ -1,6 +1,6 @@
 {
   "name": "synthetic-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "General-purpose synthetic data generation: varied LLM-written text (training pairs, eval inputs, personas, records, read-aloud sentences) on any model route, plus tabular fit-and-sample, schema generation, PII swap, real-to-synthetic conversion, diversity and quality checks. Private preferences live in a user-data overlay.",
   "author": {
     "name": "Daniel Rosehill",
