@@ -9,7 +9,7 @@ Plugins that split a job with `synthetic-data` or hand work to and from it.
 
 | Plugin | Marketplace | What it adds | Repo |
 |--------|-------------|--------------|------|
-| `ai-model-development` | `danielrosehill` | Plan small custom models and fine-tunes, label data (annotation schemas, Label Studio, private Hugging Face Spaces, voice), then save training recipes privately and run them on Modal, RunPod or local Unsloth | https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin |
+| `ai-model-development` | `danielrosehill` | Plan small custom models and fine-tunes, label data (annotation schemas, Label Studio, private Hugging Face Spaces, voice), then save training recipes privately and run them on Modal, RunPod or local Unsloth | https://github.com/danielrosehill/AI-Model-Development-Plugin |
 
 ## Procedure
 

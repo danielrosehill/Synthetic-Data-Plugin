@@ -65,7 +65,7 @@ claude plugins install synthetic-data@<marketplace>
 
 ## Complementary plugins
 
-- [`ai-model-development`](https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin): Plan small custom models and fine-tunes, label data (Label Studio, private Hugging Face Spaces, voice), then save training recipes privately and run them on Modal, RunPod or local Unsloth
+- [`ai-model-development`](https://github.com/danielrosehill/AI-Model-Development-Plugin): Plan small custom models and fine-tunes, label data (Label Studio, private Hugging Face Spaces, voice), then save training recipes privately and run them on Modal, RunPod or local Unsloth
 
 ## License
 
